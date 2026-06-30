@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-container" id="loginBox">
+    <div class="login-card">
+        <h2>🔐 Welcome Back</h2>
+
+        <input type="text" id="user" placeholder="Username">
+        <input type="password" id="pass" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <p>Demo: admin / 1234</p>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard hidden" id="app">
+
+    <h1>🎓 Student Management System </h1>
+
+    <div class="card">
+
+        <div class="form">
+            <input type="text" id="name" placeholder="Student Name">
+            <input type="text" id="roll" placeholder="Roll No">
+            <input type="text" id="marks" placeholder="Marks">
+            <button onclick="addStudent()">Save Student</button>
+        </div>
+
+
+        <input type="text" id="search" placeholder="🔍 Search student..." onkeyup="searchStudent()">
+
+    </div>
+
+    <div class="card table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll</th>
+                    <th>Marks</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
